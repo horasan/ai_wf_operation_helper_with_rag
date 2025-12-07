@@ -1,0 +1,16 @@
+batchName,timestamp,error_description,nextaction
+CREDIT_RISK_SCORING,2025-02-11 00:00:00,Null values encountered in critical column RATE_CODE for batch run,restart_from_current_state
+ACCOUNTS_NPA_CLASSIFICATION,2025-02-11 00:04:00,CUSTOMER_SEGMENT feed missing for processing date,restart_from_beginning
+TREASURY_MM_POSITION_UPDATE,2025-02-11 00:04:00,Record validation failed: CUSTOMER_SEGMENT,finish_batch
+TREASURY_FX_REVALUATION,2025-02-11 00:03:00,Inconsistent data detected between RATE_CODE and LOAN_ACCOUNT modules,finish_batch
+TREASURY_FX_REVALUATION,2025-02-11 00:04:00,API timeout while fetching KYC_FLAG data from upstream service,finish_batch
+ACCOUNTS_NPA_CLASSIFICATION,2025-02-11 00:15:00,Record validation failed: RATE_CODE,finish_batch
+ACCOUNTS_TD_INTEREST_ACCRUAL,2025-02-11 00:12:00,RATE_CODE feed missing for processing date,restart_from_beginning
+CREDIT_LOAN_DISBURSEMENT,2025-02-11 00:21:00,Inconsistent data detected between CUSTOMER_SEGMENT and TREASURY_POSITION modules,restart_from_current_state
+CUSTOMER_KYC_REFRESH,2025-02-11 00:08:00,Process halted due to missing field CUSTOMER_SEGMENT in table TD_RATE_MASTER,restart_from_current_state
+ACCOUNTS_DEBIT_SWEEP,2025-02-11 00:09:00,Record validation failed: RATE_CODE,restart_from_beginning
+ACCOUNTS_NPA_CLASSIFICATION,2025-02-11 00:10:00,Inconsistent data detected between CUSTOMER_SEGMENT and TD_RATE_MASTER modules,restart_from_current_state
+CREDIT_LOAN_DISBURSEMENT,2025-02-11 00:11:00,Null values encountered in critical column KYC_FLAG for batch run,restart_from_current_state
+TREASURY_MM_POSITION_UPDATE,2025-02-11 00:36:00,RATE_CODE feed missing for processing date,restart_from_current_state
+ACCOUNTS_NPA_CLASSIFICATION,2025-02-11 00:13:00,API timeout while fetching ACCOUNT_STATUS data from upstream service,restart_from_beginning
+TREASURY_FX_REVALUATION,2025-02-11 00:14:00,Null values encountered in critical column CUSTOMER_SEGMENT for batch run,restart_from_beginning
